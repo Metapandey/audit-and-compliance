@@ -19,7 +19,7 @@ GitHub is the source. Each guide is also shared as:
 
 ## What goes in
 
-- Guides written in my own words
+- Guides that summarise the law and official guidance, with links to the sources
 - Generic scripts, KQL queries, PowerShell, Terraform and policy JSON that work in any lab tenant
 - Sample data that is fake or generated
 - Checklists and audit test lists
@@ -35,7 +35,4 @@ Before every commit: search for client names, GUIDs and internal domains.
 
 ## Licence
 
-Pick a licence before others start reusing the work. A common split:
-
-- Code: MIT licence
-- Written guides: Creative Commons Attribution 4.0 (CC BY 4.0)
+No licence has been chosen yet, so normal copyright applies. Open an issue if you want to reuse something.
